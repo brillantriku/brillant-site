@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="マッサージ・もみほぐしとストレッチの違いを、上田市のストレッチ専門店brillantがわかりやすく解説。「ほぐす」と「伸ばす」の違い、向いている方、ストレッチを中心にもみほぐしも組み合わせるbrillantの施術をご紹介します。初回60分4,600円から。">
+  <meta name="description" content="マッサージ・もみほぐしとストレッチの違いを、上田市のストレッチ専門店brillantがわかりやすく解説。「ほぐす」と「伸ばす」の違い、肩こり・腰痛・スポーツなどお悩み別の選び方、ストレッチを中心にもみほぐしも組み合わせるbrillantの施術をご紹介します。初回60分4,600円から。">
   <meta name="theme-color" content="#fbfaf7">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://brillant-stretch.com/massage-and-stretch">
@@ -28,6 +28,17 @@
     .compare-table thead th.is-stretch { color: #a95029; background: #fdf4ee; border-top: 3px solid #c7693d; border-bottom-color: #c7693d; }
     .compare-table tbody th { width: 20%; font-size: 14px; font-weight: 600; color: #a95029; letter-spacing: .04em; white-space: nowrap; }
     .compare-table td.is-stretch { background: #fdf4ee; font-weight: 500; }
+    .choose-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .choose-card { background: #fff; color: #202b38; border: 1px solid #e6e1d8; padding: 28px 26px; display: flex; flex-direction: column; }
+    .choose-card .choose-en { font-size: 12px; font-weight: 600; letter-spacing: .12em; color: #c7693d; }
+    .choose-card h3 { font-family: "Noto Serif JP", serif; font-size: 20px; font-weight: 600; margin: 8px 0 18px; line-height: 1.5; }
+    .choose-card dl { margin: 0 0 20px; font-size: 15px; line-height: 1.85; }
+    .choose-card dt { font-size: 12px; font-weight: 600; letter-spacing: .06em; color: #6b7480; margin-top: 12px; }
+    .choose-card dt.is-stretch { color: #a95029; }
+    .choose-card dd { margin: 2px 0 0; }
+    .choose-card dd.is-stretch { background: #fdf4ee; padding: 8px 12px; margin-top: 4px; font-weight: 500; }
+    .choose-card a { margin-top: auto; font-size: 14px; font-weight: 600; color: #a95029; text-decoration: none; border-top: 1px solid #e6e1d8; padding-top: 14px; }
+    @media (max-width: 900px) { .choose-grid { grid-template-columns: 1fr; } }
     @media (max-width: 640px) {
       .compare-table, .compare-table tbody, .compare-table tr, .compare-table th, .compare-table td { display: block; width: 100%; }
       .compare-table { border: 0; background: transparent; font-size: 15px; }
@@ -48,7 +59,7 @@
       "@id": "https://brillant-stretch.com/massage-and-stretch#webpage",
       "url": "https://brillant-stretch.com/massage-and-stretch",
       "name": "上田市｜マッサージとストレッチの違いとは？｜ストレッチ専門店brillant",
-      "description": "マッサージ・もみほぐしとストレッチの違いを、上田市のストレッチ専門店brillantがわかりやすく解説。「ほぐす」と「伸ばす」の違い、向いている方、ストレッチを中心にもみほぐしも組み合わせるbrillantの施術をご紹介します。",
+      "description": "マッサージ・もみほぐしとストレッチの違いを、上田市のストレッチ専門店brillantがわかりやすく解説。「ほぐす」と「伸ばす」の違い、肩こり・腰痛・スポーツなどお悩み別の選び方、ストレッチを中心にもみほぐしも組み合わせるbrillantの施術をご紹介します。",
       "inLanguage": "ja",
       "isPartOf": { "@id": "https://brillant-stretch.com/#website" },
       "about": { "@id": "https://brillant-stretch.com/#business" },
@@ -70,6 +81,11 @@
           "@type": "Question",
           "name": "マッサージとストレッチは何が違うのですか？",
           "acceptedAnswer": { "@type": "Answer", "text": "マッサージやもみほぐしは筋肉を押したりもんだりして「ほぐす」ケア、ストレッチは筋肉を「伸ばし」、関節を動かして動きやすさに目を向けるケアです。brillantはストレッチ専門店として、伸ばす施術を中心に、もみほぐしも組み合わせて行います。" }
+        },
+        {
+          "@type": "Question",
+          "name": "肩こりや腰痛には、マッサージとストレッチのどちらが向いていますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "張りをほぐしてリラックスしたい方にはマッサージやもみほぐし、肩が上がりにくい・前屈しにくいなど動かしにくさも気になる方にはストレッチが向いています。brillantでは状態を確認し、ストレッチを中心にもみほぐしも組み合わせます。強い痛みやしびれがある場合は、医療機関へご相談ください。" }
         },
         {
           "@type": "Question",
@@ -199,6 +215,43 @@
       </div>
     </section>
 
+    <section class="intro section" id="concerns">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span></span> BY CONCERN</p>
+        <h2>肩こり・腰痛・スポーツ。<br>お悩み別の選び方。</h2>
+      </div>
+      <div class="choose-grid reveal">
+        <article class="choose-card">
+          <span class="choose-en">SHOULDER / NECK</span>
+          <h3>肩こり・首こり</h3>
+          <dl>
+            <dt>マッサージ・もみほぐし</dt><dd>張っている肩や首の筋肉をほぐす</dd>
+            <dt class="is-stretch">ストレッチ</dt><dd class="is-stretch">肩甲骨や胸まわりも伸ばし、腕を上げる・首を回すといった動かしやすさにも目を向ける</dd>
+          </dl>
+          <a href="/shoulder-neck">肩こり・首こりのページを見る →</a>
+        </article>
+        <article class="choose-card">
+          <span class="choose-en">LOWER BACK / HIP</span>
+          <h3>腰痛・腰まわりの重さ</h3>
+          <dl>
+            <dt>マッサージ・もみほぐし</dt><dd>腰まわりの張りをほぐす</dd>
+            <dt class="is-stretch">ストレッチ</dt><dd class="is-stretch">腰とつながる股関節やお尻、太もも裏も伸ばし、前屈やかがむ動きのしやすさにも目を向ける</dd>
+          </dl>
+          <a href="/lower-back">腰まわり・股関節のページを見る →</a>
+        </article>
+        <article class="choose-card">
+          <span class="choose-en">SPORTS / GOLF</span>
+          <h3>スポーツ・ゴルフ</h3>
+          <dl>
+            <dt>マッサージ・もみほぐし</dt><dd>運動後の張りをゆったりほぐす</dd>
+            <dt class="is-stretch">ストレッチ</dt><dd class="is-stretch">スイングや走りで使う肩・背中・股関節を伸ばし、動きの幅を広げることにも目を向ける</dd>
+          </dl>
+          <a href="/sports-mobility">スポーツ・ゴルフのページを見る →</a>
+        </article>
+      </div>
+      <p class="intro-answer reveal">デスクワークや長時間の運転で身体が重い方も、まずは今の動きを一緒に確認するところから始めます。</p>
+    </section>
+
     <section class="features section" id="features">
       <div class="section-heading centered reveal">
         <p class="eyebrow"><span></span> OUR APPROACH</p>
@@ -280,6 +333,7 @@
       </div>
       <div class="faq-list reveal">
         <details><summary><span>Q</span>マッサージとストレッチは何が違うのですか？</summary><p>マッサージやもみほぐしは筋肉を押したりもんだりして「ほぐす」ケア、ストレッチは筋肉を「伸ばし」、関節を動かして動きやすさに目を向けるケアです。brillantはストレッチ専門店として、伸ばす施術を中心に、もみほぐしも組み合わせて行います。</p></details>
+        <details><summary><span>Q</span>肩こりや腰痛には、マッサージとストレッチのどちらが向いていますか？</summary><p>張りをほぐしてリラックスしたい方にはマッサージやもみほぐし、肩が上がりにくい・前屈しにくいなど動かしにくさも気になる方にはストレッチが向いています。brillantでは状態を確認し、ストレッチを中心にもみほぐしも組み合わせます。強い痛みやしびれがある場合は、医療機関へご相談ください。</p></details>
         <details><summary><span>Q</span>身体が硬くてもストレッチを受けられますか？</summary><p>はい。強さや伸ばす範囲は、身体の反応とご希望を確認しながら調整します。硬さが気になる方こそ、無理のない範囲から始められます。</p></details>
         <details><summary><span>Q</span>マッサージ店とストレッチ専門店、どちらに行けばよいか迷っています。</summary><p>その場でゆったりほぐされたい方にはマッサージ、肩が上がりにくい・前屈しにくいなど「動かしにくさ」も気になる方にはストレッチが向いています。迷う方は、ストレッチともみほぐしを組み合わせた初回80分（6,000円・税込）がおすすめです。</p></details>
       </div>
